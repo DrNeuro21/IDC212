@@ -1,0 +1,3 @@
+f = open("liked_song.txt", "w")
+
+f.write("Liked Songs: Bad Habits by Ed Sheeran, I'm Just Ken by Ryan Gosling,Mastermind by Taylor Swift,Uptown Funk by Mark Ronson ft. Bruno Mars,Ghost by Justin Bieber")
